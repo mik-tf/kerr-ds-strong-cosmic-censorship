@@ -23,7 +23,7 @@ header-includes:
 
 **Keywords.** rotating black hole; Cauchy horizon; strong cosmic censorship; computer-assisted proof; interval arithmetic; introductory text.
 
-*Version 1.0, 2026-12-25. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25620982](https://doi.org/10.5281/zenodo.25620982). This text is licensed under CC BY 4.0.*
 
 # Three horizons {#sec.horizons .unnumbered}
 

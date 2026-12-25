@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Kerr-de Sitter black hole, strong cosmic censorship, quasinormal modes, Cauchy horizon, computer-assisted proof, interval arithmetic.
 
-*Version 1.0, 2026-12-25. CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25620982](https://doi.org/10.5281/zenodo.25620982). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -609,7 +609,7 @@ The theorem concerns one mode. It does not say that this mode is the slowest one
 
 # Code and data {#sec.code .unnumbered}
 
-The code and data are archived at https://github.com/mik-tf/kerr-ds-strong-cosmic-censorship; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/kerr-ds-strong-cosmic-censorship (DOI: 10.5281/zenodo.25620982).
 
 The repository contains:
 
