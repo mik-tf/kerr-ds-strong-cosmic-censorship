@@ -1,0 +1,2 @@
+24 segments, 252 patches, 23 joins, worst ratio 0.701
+one mode branch for every real a in [0.2570249216, 1.022358]: 0.004647777 < beta < 0.49442364, |W| > 9.92e-08

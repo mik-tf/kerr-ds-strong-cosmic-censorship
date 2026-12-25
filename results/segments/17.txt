@@ -1,0 +1,10 @@
+KdS scalar mode, Lambda M^2 = 3/50, m = 2, parity even, start x = r_+ = 1.109375, a in [1.021776, 1.021776969]
+  try del=0.00391 at x=1.109375: analytic
+  try del=0.00274 at x=1.109375: analytic
+   1 x=[1.10554885865,1.109375] a=[1.021776,1.0218922] beta in [0.4633759,0.4686082] |W|>7.586611e-07 c=0.16 tau=1.2e-11
+  try del=0.002 at x=1.105548859: analytic
+   2 x=[1.1027584076,1.10554885865] a=[1.021892,1.0219684] beta in [0.4671647,0.4710959] |W|>6.680965e-07 c=0.13 tau=1.1e-11
+   3 x=[1.1015625,1.1027584076] a=[1.021968,1.0219991] beta in [0.4701438,0.4718634] |W|>6.252462e-07 c=0.081 tau=9.9e-12
+CERTIFIED for every real a in [1.021776969, 1.021999]: 0.4633759 < beta(a) < 0.47186332, |W(a)| > 6.252462e-07; 3 linked patches, a half-width from 1.54e-05 to 5.76e-05
+START x=0x1.1cp+0 w=0x1.d2e3c5dd78656p-1,-0x1.c0f6010b91b3p-8 lam=0x1.8c9cc99af37f5p+1,0x1.1ebc06af5799dp-6 tau=0x1.848e658eacc9bp-37 r=0x1.4a4b33ea3e9aep-34
+END   x=0x1.1ap+0 w=0x1.d50b49fd1269fp-1,-0x1.66baaef710c78p-8 lam=0x1.8b2e29d6cc9d6p+1,0x1.c8dd85b8124b6p-7 tau=0x1.5ba4ad05d5df5p-37 r=0x1.3fec0b4b95b82p-34

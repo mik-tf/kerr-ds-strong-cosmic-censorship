@@ -1,0 +1,5 @@
+KdS scalar mode, Lambda M^2 = 3/50, m = 2, parity even, start x = r_+ = 2.171875, a in [0.2814059, 0.2814059086]
+   1 x=[2.171875,2.1796875] a=[0.2570247,0.28140616] beta in [0.004647777,0.005634677] |W|>0.39753 c=0.13 tau=9.9e-12
+CERTIFIED for every real a in [0.2570249216, 0.2814059]: 0.004647777 < beta(a) < 0.0056346764, |W(a)| > 0.39753; 1 linked patches, a half-width from 0.0122 to 0.0122
+START x=0x1.16p+1 w=0x1.879b5366e7462p-2,-0x1.1183a44e1774dp-4 lam=0x1.65f15f00d7309p+2,0x1.2689a45a2286ap-4 tau=0x1.5b362b26343fcp-37 r=0x1.303924ee1fba6p-34
+END   x=0x1.17p+1 w=0x1.814cf82d39501p-2,-0x1.118f3515a3a8ep-4 lam=0x1.687a2068f9207p+2,0x1.0e40216d4a709p-4 tau=0x1.5b362b26343fcp-37 r=0x1.303924ee1fba6p-34

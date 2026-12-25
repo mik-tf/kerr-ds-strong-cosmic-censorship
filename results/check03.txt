@@ -1,0 +1,20 @@
+  grid maximum G <= 2.98572609447   (2/pi) ln 24 + 1 <= 3.02321190605
+  (2/pi) ln 25 + 1 <= 3.04919999491
+PASS Lambda (24 nodes, degree 23) <= 3.1: certified upper bound 3.01293233542
+  exact E0 in [1.5560531836454318142138952442252029e-16, 1.5560531836454318142138952442324283e-16]   rho in [4.7912878474779200032940235968633066, 4.7912878474779200032940235968640954]
+PASS exact E0 <= value used by the code, 1.556053183645436e-16
+PASS 32-gon of vertex radius 2.52 has apothem > 2.5
+PASS inverse metric identity
+PASS det g = -(rho^2 sin/Xi^2)^2
+PASS separation: rho^2 g^-1(k,k) = J^2/(Delta_theta sin^2) - K^2/Delta
+PASS norm of d tau_in and d(u+Xi r) = Xi^2[Delta-2(r^2+a^2)+a^2 sin^2/Delta_theta]/rho^2
+PASS product of the two in the interior
+PASS outgoing-chart metric has no 1/Delta: g_rr = 0, g_ur = -1/(a**2*h + 1)
+  roots ['-7.911368492', '0.1339191121', '2.065546856', '5.711902524']  convergence ratio 0.5
+  FLOAT beta = 0.0206053388443  s = (0.0206053388443 - 1.02060264716j)  |W| = 0.13380116  |B| = 0.0756036
+PASS FLOAT Re s = beta and p_smooth has real part -beta/2
+PASS FLOAT 0 < beta < 1/2 and B != 0
+PASS FLOAT derivative in the outgoing chart grows like x^(beta-1): measured -0.97939466, expected -0.97939466
+PASS FLOAT Frobenius tail bound, n = 57..399: tests hold, worst ratio 0.0003118, tail/bound 4.419e-5
+PASS FLOAT regular tail bound, n = 57..399: tests hold, worst ratio 0.01517, tail/bound 0.002807
+ALL PASS

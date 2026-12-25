@@ -1,0 +1,12 @@
+{
+  "program": "kds_interval02.c",
+  "compiler": "gcc 13.3.0",
+  "flags": "-std=c99 -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -fno-builtin",
+  "FMA": 0,
+  "hwsqrt": 0,
+  "x87": 0,
+  "compare": "-O0 == -O2",
+  "segments": 24,
+  "patches": 252,
+  "sha256": "522cf34df4d87743cd088d2e07adfe0a66f1209af3cd845e4a78e6539360c6ee"
+}

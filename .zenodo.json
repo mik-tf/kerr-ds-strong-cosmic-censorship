@@ -1,0 +1,31 @@
+{
+  "title": "Linear scalar strong cosmic censorship for Kerr-de Sitter black holes with Lambda M^2 = 0.06 on an explicit spin interval",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/kerr-ds-strong-cosmic-censorship",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "For Kerr-de Sitter black holes with cosmological constant times mass squared equal to 0.06 and every spin a/M from 0.2571 to 1.02235, we prove that generic smooth initial data give linear scalar waves that are not in H^1 near the part of the Cauchy horizon that the data control. A computer-assisted proof in interval arithmetic gives a continuous branch of quasinormal modes whose decay rate, divided by the surface gravity of the Cauchy horizon, stays between 0.0046 and 0.4945. The theorem does not cover the extremal limit.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Kerr-de Sitter black hole",
+    "strong cosmic censorship",
+    "quasinormal modes",
+    "Cauchy horizon",
+    "computer-assisted proof",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}
